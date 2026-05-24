@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Shoaib 👋
 
-<!--
-**SykeLopse/SykeLopse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white)
+![AI Models](https://img.shields.io/badge/AI_Training-Active-orange?style=for-the-badge)
+![Front-End](https://img.shields.io/badge/Front_End-Web_Dev-success?style=for-the-badge)
 
-Here are some ideas to get you started:
+**Passionate Developer | AI Enthusiast | Tech Student**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA student at NIELIT Srinagar combining a solid foundation in front-end web development with hands-on experience in AI model training.
+
+I pride myself on my adaptability. Whether it means learning a completely new technical domain from scratch, jumping into dynamic project requirements, or balancing complex coursework with night-shift work, I'm fully prepared to put in the hours and add immediate value to a team.
+
+### 💻 Tech & Tools
+* **Languages:** Python, C++, HTML/CSS/JavaScript
+* **Focus Areas:** AI Model Training, Front-End Architecture, Data Structures
+* **DevOps/Tools:** Git, Linux (WSL), Matplotlib
+
+### 🚀 Currently Working On
+* Building and testing mathematical models for system failure probability in Python.
+* Deep-diving into computer architecture and system calls.
+
+📫 **Let's connect:** iamshoaibmir@gmail.com
